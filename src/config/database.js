@@ -1,0 +1,17 @@
+const mongoose = require('mongoose');
+
+
+function connectToDb() {
+  mongoose
+    .connect(
+      "mongodb://cohort:kg7cte2agvRM7k6F@ac-gzmcscs-shard-00-00.ohztole.mongodb.net:27017,ac-gzmcscs-shard-00-01.ohztole.mongodb.net:27017,ac-gzmcscs-shard-00-02.ohztole.mongodb.net:27017/?replicaSet=atlas-kn3t81-shard-0&ssl=true&authSource=admin",
+    )
+    .then(() => {
+      console.log("Connected To Db");
+    })
+
+}
+
+
+
+module.exports = connectToDb;
